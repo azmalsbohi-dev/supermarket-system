@@ -32,9 +32,7 @@ namespace SuperMarket
         public DataTable Select_Product()
         {
             //Step 1: Create Sql Connection
-            string con = "Data Source = Ahmed;" +
-               "Initial Catalog = supermarket;" +
-              "Integrated Security = True";
+            string con = SuperMarket.Properties.Settings.Default.supermarketConnectionString;
             SqlConnection connection = new SqlConnection(con);
 
             //Create Datatable to hold the records from the database
@@ -151,9 +149,7 @@ namespace SuperMarket
             string Description = textBoxDescrip.Text;
             string Quantity = textBoxQuantity.Text;
             string Price = textBoxPrice.Text;
-            string con = "Data Source = Ahmed;" +
-             "Initial Catalog = supermarket;" +
-            "Integrated Security = True";
+            string con = SuperMarket.Properties.Settings.Default.supermarketConnectionString;
             SqlConnection connection = new SqlConnection(con);
 
             try

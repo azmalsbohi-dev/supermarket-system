@@ -28,9 +28,7 @@ namespace SuperMarket.PL
             string Salary = textBoxSalary.Text;
             string Username = textBoxUsername.Text;
             string Password = textBoxPassword.Text;
-            string con = "Data Source = Ahmed;" +
-                "Initial Catalog = supermarket;" +
-               "Integrated Security = True";
+            string con = SuperMarket.Properties.Settings.Default.supermarketConnectionString;
             SqlConnection connection = new SqlConnection(con);
 
             try

@@ -24,9 +24,7 @@ namespace SuperMarket.PL
         public DataTable Select_Employee()
         {
             //Step 1: Create Sql Connection
-            string con = "Data Source = Ahmed;" +
-               "Initial Catalog = supermarket;" +
-              "Integrated Security = True";
+            string con = SuperMarket.Properties.Settings.Default.supermarketConnectionString;
             SqlConnection connection = new SqlConnection(con);
 
             //Create Datatable to hold the records from the database
@@ -124,9 +122,7 @@ namespace SuperMarket.PL
         private void buttonDelete_Click(object sender, EventArgs e)
         {
             string Emp_Name = textBoxEmployeeName.Text;
-            string con = "Data Source = Ahmed;" +
-             "Initial Catalog = supermarket;" +
-            "Integrated Security = True";
+            string con = SuperMarket.Properties.Settings.Default.supermarketConnectionString;
             SqlConnection connection = new SqlConnection(con);
 
             try

@@ -22,9 +22,7 @@ namespace SuperMarket
         public Login()
         {
             InitializeComponent();
-            con = new SqlConnection("Data Source = Ahmed;" +
-                "Initial Catalog = supermarket;" +
-                "Integrated Security = True");
+            con = new SqlConnection(SuperMarket.Properties.Settings.Default.supermarketConnectionString);
 
         }
 

@@ -26,7 +26,7 @@ namespace SuperMarket.Properties {
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.Configuration.SpecialSettingAttribute(global::System.Configuration.SpecialSetting.ConnectionString)]
-        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=Ahmed;Initial Catalog=supermarket;Integrated Security=True")]
+        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=.\\SQLEXPRESS;Initial Catalog=supermarket;Integrated Security=True")]
         public string supermarketConnectionString {
             get {
                 return ((string)(this["supermarketConnectionString"]));

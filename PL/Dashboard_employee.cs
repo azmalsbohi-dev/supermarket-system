@@ -48,9 +48,7 @@ namespace SuperMarket.PL
             panel8.Hide();
 
 
-            string con = "Data Source = Ahmed;" +
-             "Initial Catalog = supermarket;" +
-            "Integrated Security = True";
+            string con = SuperMarket.Properties.Settings.Default.supermarketConnectionString;
             SqlConnection connection = new SqlConnection(con);
 
             try

@@ -24,9 +24,7 @@ namespace SuperMarket.PL
             string Description = textBoxDescrip.Text;
             string Quantity = textBoxQuantity.Text;
             string Price = textBoxPrice.Text;          
-            string con = "Data Source = Ahmed;" +
-                "Initial Catalog = supermarket;" +
-               "Integrated Security = True";
+            string con = SuperMarket.Properties.Settings.Default.supermarketConnectionString;
             SqlConnection connection = new SqlConnection(con);
 
             try

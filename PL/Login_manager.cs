@@ -17,9 +17,7 @@ namespace SuperMarket.PL
         public Login_manager()
         {
             InitializeComponent();
-            con = new SqlConnection("Data Source = Ahmed;" +
-               "Initial Catalog = supermarket;" +
-               "Integrated Security = True");
+            con = new SqlConnection(SuperMarket.Properties.Settings.Default.supermarketConnectionString);
         }
 
         private void button2_Click(object sender, EventArgs e)
